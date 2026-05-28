@@ -1,2 +1,7 @@
 streamlit
-pandas 
+pandas
+torch
+transformers
+peft
+accelerate
+safetensors
